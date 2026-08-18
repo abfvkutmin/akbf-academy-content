@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-18T00:00:00.000Z",
+  "notice": "DEMO / MOCK DATA. Материалы созданы для прототипа АКБФ и не являются инвестиционной рекомендацией.",
+  "courses": [
+    {
+      "id": "akbf-invest-start",
+      "source": "AKBF",
+      "title": "Инвестиции с нуля",
+      "description": "Базовый маршрут: цели, риск, инструменты и первый осознанный портфель.",
+      "imageUrl": "",
+      "difficulty": "Начальный",
+      "durationMinutes": 55,
+      "pointsReward": 170,
+      "published": true,
+      "category": "Старт",
+      "instructor": { "id": "akbf-team", "name": "Команда АКБФ", "company": "АО ИК «АКБФ»" },
+      "lessons": [
+        {
+          "id": "akbf-invest-start-01",
+          "title": "Цель раньше инструмента",
+          "type": "TEXT",
+          "required": true,
+          "durationMinutes": 12,
+          "content": {
+            "lead": "Инвестиционный план начинается не с выбора акции, а с понимания срока, цели и допустимого риска.",
+            "blocks": [
+              { "heading": "Горизонт", "text": "Разделите цели на короткие, средние и долгосрочные. Чем ближе дата, тем важнее ликвидность и предсказуемость результата." },
+              { "heading": "Риск", "text": "Оцените не только желание заработать, но и способность пережить временное снижение стоимости портфеля без продажи в неподходящий момент." },
+              { "heading": "Резерв", "text": "Финансовая подушка не заменяется инвестиционным портфелем. Она снижает риск вынужденной продажи активов." }
+            ],
+            "disclaimer": "Учебный материал. Не является индивидуальной инвестиционной рекомендацией."
+          }
+        },
+        {
+          "id": "akbf-invest-start-02",
+          "title": "Риск и доходность",
+          "type": "VIDEO",
+          "required": true,
+          "durationMinutes": 14,
+          "content": { "videoUrl": "", "transcript": "MOCK VIDEO: добавьте разрешённую ссылку на собственный ролик АКБФ. Основная идея — высокая потенциальная доходность обычно сопровождается большей неопределённостью результата." }
+        },
+        {
+          "id": "akbf-invest-start-03",
+          "title": "Конструктор первого портфеля",
+          "type": "PRACTICAL_TASK",
+          "required": true,
+          "durationMinutes": 20,
+          "content": { "task": "Сформулируйте одну финансовую цель, срок, требуемую сумму и максимальную просадку, которую вы готовы принять.", "checklist": ["Цель измерима", "Указан срок", "Учтён резерв", "Определён допустимый риск"] }
+        },
+        {
+          "id": "akbf-invest-start-04",
+          "title": "Проверка понимания",
+          "type": "QUIZ",
+          "required": true,
+          "durationMinutes": 9,
+          "quiz": {
+            "passPercent": 70,
+            "questions": [
+              { "id": "q-start-1", "text": "С чего разумнее начать инвестиционный план?", "answers": [{ "id": "a", "text": "С выбора самой доходной акции" }, { "id": "b", "text": "С цели, срока и оценки риска" }, { "id": "c", "text": "С максимального кредитного плеча" }], "correctAnswerId": "b" },
+              { "id": "q-start-2", "text": "Для чего нужна финансовая подушка?", "answers": [{ "id": "a", "text": "Чтобы не продавать инвестиции из-за срочных расходов" }, { "id": "b", "text": "Чтобы гарантировать доходность портфеля" }, { "id": "c", "text": "Чтобы отменить рыночный риск" }], "correctAnswerId": "a" },
+              { "id": "q-start-3", "text": "Что обычно означает более высокая ожидаемая доходность?", "answers": [{ "id": "a", "text": "Гарантию результата" }, { "id": "b", "text": "Отсутствие колебаний" }, { "id": "c", "text": "Более высокий риск" }], "correctAnswerId": "c" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "akbf-bonds-base",
+      "source": "AKBF",
+      "title": "Основы облигаций",
+      "description": "Как устроены долговые инструменты, купон, доходность и кредитный риск.",
+      "imageUrl": "",
+      "difficulty": "Начальный",
+      "durationMinutes": 48,
+      "pointsReward": 150,
+      "published": true,
+      "category": "Инструменты",
+      "instructor": { "id": "akbf-research", "name": "Аналитическая команда АКБФ", "company": "АО ИК «АКБФ»" },
+      "lessons": [
+        { "id": "akbf-bonds-01", "title": "Что покупает держатель облигации", "type": "TEXT", "required": true, "durationMinutes": 12, "content": { "lead": "Облигация фиксирует долговые обязательства эмитента перед инвестором.", "blocks": [{ "heading": "Номинал", "text": "Сумма, которую эмитент должен погасить по условиям выпуска." }, { "heading": "Купон", "text": "Периодическая выплата; ставка может быть фиксированной, плавающей или определяться условиями выпуска." }] } },
+        { "id": "akbf-bonds-02", "title": "Цена и доходность", "type": "TEXT", "required": true, "durationMinutes": 13, "content": { "lead": "Рыночная цена и требуемая доходность облигации обычно движутся в противоположных направлениях.", "blocks": [{ "heading": "До погашения", "text": "Показатель учитывает цену покупки, будущие выплаты и срок при заданных предпосылках." }, { "heading": "НКД", "text": "Накопленный купонный доход учитывается при расчётах между продавцом и покупателем." }] } },
+        { "id": "akbf-bonds-03", "title": "Карта рисков", "type": "DOCUMENT", "required": false, "durationMinutes": 8, "content": { "documentUrl": "", "description": "MOCK DOCUMENT: шаблон памятки о кредитном, процентном и ликвидном рисках." } },
+        { "id": "akbf-bonds-04", "title": "Тест по облигациям", "type": "QUIZ", "required": true, "durationMinutes": 15, "quiz": { "passPercent": 70, "questions": [
+          { "id": "q-bond-1", "text": "Кто принимает долговое обязательство при выпуске облигации?", "answers": [{ "id": "a", "text": "Эмитент" }, { "id": "b", "text": "Держатель" }, { "id": "c", "text": "Регистратор" }], "correctAnswerId": "a" },
+          { "id": "q-bond-2", "text": "Что обычно происходит с ценой облигации при росте требуемой рынком доходности?", "answers": [{ "id": "a", "text": "Растёт" }, { "id": "b", "text": "Снижается" }, { "id": "c", "text": "Всегда остаётся прежней" }], "correctAnswerId": "b" },
+          { "id": "q-bond-3", "text": "Какой риск связан со способностью эмитента выполнить обязательства?", "answers": [{ "id": "a", "text": "Кредитный" }, { "id": "b", "text": "Интерфейсный" }, { "id": "c", "text": "Навигационный" }], "correctAnswerId": "a" }
+        ] } }
+      ]
+    },
+    {
+      "id": "akbf-iis-guide",
+      "source": "AKBF",
+      "title": "ИИС: от открытия до инвестирования",
+      "description": "Учебный маршрут по назначению ИИС, ограничениям и последовательности действий.",
+      "imageUrl": "",
+      "difficulty": "Средний",
+      "durationMinutes": 62,
+      "pointsReward": 170,
+      "published": true,
+      "category": "Налоговые инструменты",
+      "instructor": { "id": "akbf-team", "name": "Команда АКБФ", "company": "АО ИК «АКБФ»" },
+      "lessons": [
+        { "id": "akbf-iis-01", "title": "Назначение ИИС", "type": "TEXT", "required": true, "durationMinutes": 14, "content": { "lead": "ИИС — специальный брокерский счёт с установленными законом условиями.", "blocks": [{ "heading": "Перед открытием", "text": "Уточните актуальные правила, срок владения и применимость налоговых льгот к вашей ситуации." }, { "heading": "После открытия", "text": "Сам факт пополнения не формирует портфель: инвестиционные решения принимаются отдельно." }] } },
+        { "id": "akbf-iis-02", "title": "Маршрут открытия", "type": "EXTERNAL_EMBED", "required": true, "durationMinutes": 12, "content": { "embedUrl": "", "description": "MOCK EMBED: здесь размещается разрешённый интерактивный маршрут АКБФ." } },
+        { "id": "akbf-iis-03", "title": "План пополнений", "type": "PRACTICAL_TASK", "required": true, "durationMinutes": 22, "content": { "task": "Составьте календарь предполагаемых пополнений на год без указания реальных банковских реквизитов.", "checklist": ["Указана периодичность", "Суммы совместимы с бюджетом", "Оставлен резерв", "Учтён инвестиционный горизонт"] } },
+        { "id": "akbf-iis-04", "title": "Финальная проверка", "type": "QUIZ", "required": true, "durationMinutes": 14, "quiz": { "passPercent": 70, "questions": [
+          { "id": "q-iis-1", "text": "Формирует ли открытие счёта готовый инвестиционный портфель?", "answers": [{ "id": "a", "text": "Да, автоматически" }, { "id": "b", "text": "Нет, решения об инструментах принимаются отдельно" }], "correctAnswerId": "b" },
+          { "id": "q-iis-2", "text": "Что нужно проверить до открытия?", "answers": [{ "id": "a", "text": "Только цвет приложения" }, { "id": "b", "text": "Актуальные правила, срок и применимость льгот" }], "correctAnswerId": "b" },
+          { "id": "q-iis-3", "text": "Можно ли вкладывать сумму, необходимую для ближайших обязательных расходов?", "answers": [{ "id": "a", "text": "Это повышает риск вынужденной продажи" }, { "id": "b", "text": "Это всегда безопасно" }], "correctAnswerId": "a" }
+        ] } }
+      ]
+    },
+    {
+      "id": "moex-market-base-mock",
+      "externalId": "MOCK-MOEX-COURSE-001",
+      "source": "MOEX",
+      "title": "Основы фондового рынка · MOCK DATA",
+      "description": "Демонстрационный canonical-курс партнёра. Не является копией материалов Московской биржи.",
+      "imageUrl": "",
+      "difficulty": "Начальный",
+      "durationMinutes": 44,
+      "pointsReward": 150,
+      "published": true,
+      "category": "Рынок",
+      "externalUpdatedAt": "2026-08-18T00:00:00.000Z",
+      "lastSyncedAt": "2026-08-18T00:00:00.000Z",
+      "syncStatus": "MOCK",
+      "syncError": "",
+      "instructor": { "id": "moex-mock", "name": "Партнёрский контент · MOCK DATA", "company": "Московская биржа" },
+      "lessons": [
+        { "id": "moex-market-01", "externalId": "MOCK-L-001", "title": "Участники рынка", "type": "TEXT", "required": true, "durationMinutes": 12, "content": { "lead": "Демонстрационный урок о ролях инвесторов, эмитентов и инфраструктуры.", "blocks": [{ "heading": "Эмитент", "text": "Организация, выпускающая ценные бумаги." }, { "heading": "Инвестор", "text": "Участник, принимающий решение о размещении капитала и связанные риски." }] } },
+        { "id": "moex-market-02", "externalId": "MOCK-L-002", "title": "Биржевая инфраструктура", "type": "VIDEO", "required": true, "durationMinutes": 11, "content": { "videoUrl": "", "transcript": "MOCK VIDEO. После согласования API здесь отображается canonical content, полученный от партнёра." } },
+        { "id": "moex-market-03", "externalId": "MOCK-L-003", "title": "Словарь участника", "type": "DOWNLOAD", "required": false, "durationMinutes": 6, "content": { "downloadUrl": "", "description": "MOCK DOWNLOAD: демонстрационный словарь терминов." } },
+        { "id": "moex-market-04", "externalId": "MOCK-L-004", "title": "Тест по рынку", "type": "QUIZ", "required": true, "durationMinutes": 15, "quiz": { "passPercent": 70, "questions": [
+          { "id": "q-market-1", "text": "Кто выпускает ценную бумагу?", "answers": [{ "id": "a", "text": "Эмитент" }, { "id": "b", "text": "Посетитель сайта" }], "correctAnswerId": "a" },
+          { "id": "q-market-2", "text": "Кто принимает инвестиционное решение?", "answers": [{ "id": "a", "text": "Инвестор" }, { "id": "b", "text": "Система автоматически" }], "correctAnswerId": "a" },
+          { "id": "q-market-3", "text": "Является ли этот mock-курс официальным материалом MOEX?", "answers": [{ "id": "a", "text": "Да" }, { "id": "b", "text": "Нет, это демонстрационная canonical-заготовка" }], "correctAnswerId": "b" }
+        ] } }
+      ]
+    }
+  ]
+}
